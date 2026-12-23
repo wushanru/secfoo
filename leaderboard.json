@@ -1,0 +1,27 @@
+{
+  "repo": "wushanru/secfoo",
+  "generated_at": "2026-12-23T18:11:43Z",
+  "since": null,
+  "points": {
+    "hard": 10,
+    "medium": 6,
+    "low": 3
+  },
+  "levels": [
+    {
+      "name": "Gold",
+      "min_points": 100
+    },
+    {
+      "name": "Silver",
+      "min_points": 50
+    },
+    {
+      "name": "Bronze",
+      "min_points": 25
+    }
+  ],
+  "contributors": [],
+  "awards": [],
+  "needs_difficulty": []
+}
